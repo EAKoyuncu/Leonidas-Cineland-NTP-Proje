@@ -1,0 +1,23 @@
+# Maven build output
+target/
+
+# Compiled Java classes & temporary files
+*.class
+*.log
+*.tmp
+*.bak
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep data/ (database, movie posters, student docs, app prefs) so the app runs out-of-the-box!
